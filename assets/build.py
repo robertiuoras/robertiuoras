@@ -37,7 +37,6 @@ def banner(theme, phone):
     o.append(f'<g transform="translate({m} {m}) scale({s})" fill="{c["blue"]}">{MARK}</g>')
     w = t(m + 42, m + 18, 'TaskDriver', 'h', 19, c['ink'], track=-.3)
     t(m + 42 + w, m + 18, '.', 'h', 19, c['blue'])
-    if not phone: t(W - m, m + 17, 'Gold Coast, Australia', 'm', 13, c['soft'], anchor='end')
     lines = ['Your business', 'operations,', 'running on', 'autopilot'] if phone else ['Your business operations,', 'running on autopilot']
     size, lead, y = (43, 45, 126) if phone else (54, 58, 148)
     for i, l in enumerate(lines):
@@ -45,15 +44,16 @@ def banner(theme, phone):
         lw = t(m, y + i * lead, l, 'h', size, c['blue'] if blue else c['ink'], track=-size * .025)
         if i == len(lines) - 1: t(m + lw, y + i * lead, '.', 'h', size, c['ink'])
     # one real job, step by step
-    cap = 'A real job: solar quotes on WhatsApp' if phone else 'A real job: solar quotes on WhatsApp, live since March 2026'
+    cap = 'A real job: solar on WhatsApp' if phone else 'A real job: solar quotes on WhatsApp'
+    cs = 15 if phone else 17
     n = len(STEPS); dur = 8
     css = []
     if phone:
-        t(m, 312, cap, 'm', 13, c['soft'])
+        t(m, 312, cap, 'm', cs, c['soft'])
         gw, gh, gap = (W - 2 * m - 12) / 2, 46, 12
         pos = [(m + (i % 2) * (gw + gap), 330 + (i // 2) * (gh + gap)) for i in range(n)]
     else:
-        t(m, 262, cap, 'm', 13, c['soft'])
+        t(m, 262, cap, 'm', cs, c['soft'])
         gap = 28; gw, gh = (W - 2 * m - gap * (n - 1)) / n, 52
         pos = [(m + i * (gw + gap), 282) for i in range(n)]
         for i in range(n - 1):
