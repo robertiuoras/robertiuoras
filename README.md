@@ -1,29 +1,42 @@
-# Robert Iuoras · TaskDriver.ai
+<a href="https://taskdriver.ai">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="TaskDriver. Your business operations, running on autopilot. A real job: solar quotes on WhatsApp, from bill photo to quote, payment and install photos.">
+  </picture>
+</a>
 
-**I set up the automations that answer enquiries, chase quotes and clear admin for small service businesses in Australia.** I run [TaskDriver.ai](https://taskdriver.ai) on the Gold Coast. The person on your first call is the person who builds it.
+I'm Robert. I set up the automations that answer enquiries, chase quotes and clear admin for small service businesses in Australia. The person on your first call is the person who builds it.
 
-**[Book a free 30-minute call](https://calendly.com/robertiuoras/new-meeting)** · [See the client work](https://taskdriver.ai/our-work) · [taskdriver.ai](https://taskdriver.ai)
+**[Book a free 30-minute call](https://calendly.com/robertiuoras/new-meeting)** · [Client work](https://taskdriver.ai/our-work) · [taskdriver.ai](https://taskdriver.ai) · [LinkedIn](https://www.linkedin.com/in/robertiuoras)
 
-## Client work, with the numbers
+## Client work
 
-- **Voice-coaching studio** ([case study](https://taskdriver.ai/our-work/voice-coaching-studio-inbox-and-crm)): three websites now answer from one shared inbox. The CRM (GoHighLevel) used to open a new sales deal every time a customer replied; since the fix it has opened 0 duplicates. Their call-back list was repaired and showed 24 people worth a call on 8 Oct 2026.
-- **Property-investment educator** ([case study](https://taskdriver.ai/our-work/property-education-funnel-and-content-intelligence)): sign-ups that sat on the sales pages now land in one email list of 3,500 leads. A system watches 227 competitor channels and drafts scripts from what is working: 29 approved to film so far.
-- **Second to None, painting company** ([case study](https://taskdriver.ai/our-work/second-to-none-painting-website-and-enquiries)): rebuilt site, a quote form that cannot lose a request, and daily form checks. In the 30 days after the rebuild the site showed on Google's first page for 32 searches, up from 14 (Google Search Console).
-- **Australian Power, solar and batteries** ([case study](https://taskdriver.ai/our-work/australian-power-whatsapp-quote-bot)): customers send a photo of their power bill on WhatsApp and the chat takes them to a quote, payment and install photos. Live since March 2026.
+| Client | What changed | Checked |
+| :-- | :-- | :-- |
+| **[Australian Power](https://taskdriver.ai/our-work/australian-power-whatsapp-quote-bot)**<br>Solar and batteries | Customers send a photo of their power bill on WhatsApp and get taken to a quote, payment and install photos. | Live since March 2026 |
+| **[Second to None](https://taskdriver.ai/second-to-none)**<br>Painting, Auckland | Rebuilt website. Google page-one searches went from **14 to 32** in 30 days. | Search Console, 17 Oct 2026 |
+| **[Voice-coaching studio](https://taskdriver.ai/our-work/voice-coaching-studio-inbox-and-crm)** | Three websites answer from one inbox. The CRM opened a duplicate deal on every reply; since the fix, **0**. | Their live CRM, Sept 2026 |
+| **[Property educator](https://taskdriver.ai/our-work/property-education-funnel-and-content-intelligence)** | **3,500** sign-ups in one email list. **227** competitor channels watched, **29** video scripts approved to film. | Live accounts, 3 Sept and 17 Oct 2026 |
 
 ## How a job works
 
-1. Free 30-minute call. You show me the job that eats your week.
-2. A fixed written quote. Half upfront, half when it is live. No hourly billing.
-3. Built in your own accounts (Gmail, GoHighLevel, HubSpot, Xero, WhatsApp and the like). Live in 14 days or your setup fee back.
-4. Anything I built is fixed free for 30 days. Monthly care is optional.
+1. **Free 30-minute call.** You show me the job that eats your week.
+2. **Fixed written quote.** Half upfront, half when it is live. No hourly billing.
+3. **Built in your own accounts.** Gmail, GoHighLevel, HubSpot, Xero, WhatsApp. Live in 14 days or your setup fee back.
+4. **Fixed free for 30 days.** Monthly care is optional.
 
-Zapier Silver Solution Partner ([listing](https://zapier.com/partnerdirectory/partner/taskdriver-ai)) · Make certified, Levels 1 to 3.
+Zapier Silver Solution Partner ([listing](https://zapier.com/partnerdirectory/partner/taskdriver-ai)) · Make certified, Levels 1 to 3
 
-## Public code
+## Open source
 
-- **[n8n-portfolio](https://github.com/robertiuoras/n8n-portfolio)**: demo automations on test data. A CRM sync that never double-enters a lead, lead scoring, and an FAQ bot that hands over to a person instead of guessing. Each one has tests you can re-run.
-- **[quitonclose](https://github.com/robertiuoras/quitonclose)**: free macOS menu-bar app that fully quits an app when its last window closes.
-- **[claude-mods](https://github.com/robertiuoras/claude-mods)**: add-ons for Claude Code, for developers.
+| Project | What it does |
+| :-- | :-- |
+| **[n8n-portfolio](https://github.com/robertiuoras/n8n-portfolio)** | Demo automations you can re-run: a CRM sync that never double-enters a lead, lead scoring, and an FAQ bot that hands over to a person instead of guessing. |
+| **[claude-mods](https://github.com/robertiuoras/claude-mods)** | Add-ons for Claude Code: see where time goes, track every changed file, stop dangerous commands. |
+| **[quitonclose](https://github.com/robertiuoras/quitonclose)** | Free Mac menu-bar app that fully quits an app when its last window closes. |
+| **[t3code-discord-presence](https://github.com/robertiuoras/t3code-discord-presence)** | Shows your running T3 Code chats on your Discord profile, with no chat titles or messages. |
+| **[chess-playbook](https://github.com/robertiuoras/chess-playbook)** | Learn chess openings, puzzles and famous games on a phone, even in airplane mode. |
 
-Most of my client work lives in private repos, so the contribution graph below counts that work too.
+Client code stays in private repos. The contribution graph below counts that work too.
